@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Business/Business.csproj" />
+  <Project Path="Core/Core.csproj" Id="7a0ed48a-980a-4b12-a696-0a98a49b8077" />
+  <Project Path="Data Access/Data Access.csproj" />
+  <Project Path="Entities/Entities.csproj" />
+  <Project Path="ProductApi/WebApi.csproj" />
+</Solution>
